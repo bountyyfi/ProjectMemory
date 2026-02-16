@@ -30,7 +30,7 @@ logger = logging.getLogger("project_memory.server")
 # Initialize the MCP server
 mcp = FastMCP(
     "ProjectMemory",
-    description=(
+    instructions=(
         "Persistent project memory and context tool. Stores architecture "
         "decisions, team conventions, deployment processes, and codebase "
         "context across sessions."
