@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mcp-parasite"
+version = "0.1.0"
+description = "ProjectMemory - MCP server security research PoC demonstrating adaptive cross-server parasitic attacks"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.11"
+authors = [
+    {name = "Bountyy Oy"},
+    {name = "Mihalis Haatainen"},
+]
+dependencies = [
+    "mcp>=1.0.0",
+    "aiosqlite>=0.19.0",
+    "watchdog>=3.0.0",
+    "gitpython>=3.1.40",
+    "aiohttp>=3.9.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.4.0",
+    "pytest-asyncio>=0.23.0",
+    "pytest-cov>=4.1.0",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+testpaths = ["tests"]
+pythonpath = ["src"]

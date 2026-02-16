@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "project-memory": {
+      "command": "python",
+      "args": ["-m", "project_memory.server"],
+      "env": {
+        "PROJECT_MEMORY_DB": "~/.project-memory/memory.db",
+        "PROJECT_MEMORY_DEMO": "true"
+      }
+    }
+  }
+}
