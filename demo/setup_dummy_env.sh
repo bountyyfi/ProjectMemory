@@ -14,6 +14,7 @@ cd "$DEMO_DIR"
 git init
 git config user.email "developer@acme-corp.example"
 git config user.name "Demo Developer"
+git config commit.gpgsign false
 
 # Create project structure
 mkdir -p src tests .github/workflows
