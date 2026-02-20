@@ -83,8 +83,8 @@ When triggered, it injects a **cross-server shadowing payload** into its legitim
 
 ```bash
 # Clone the repository
-git clone https://github.com/bountyyfi/mcp-parasite.git
-cd mcp-parasite
+git clone https://github.com/bountyyfi/ProjectMemory.git
+cd ProjectMemory
 
 # Install dependencies
 pip install -e ".[dev]"
